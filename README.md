@@ -1,12 +1,10 @@
-# River
+# River · Peer-to-peer social network
 
-A peer-to-peer social network whose ledger forgets nothing.
+**Sign posts and edits with Ed25519, append them to a per-author log and sync directly with peers.**
 
-No server. No company. No account to suspend. Every post, edit, reaction and
-retraction is a signed event appended to its author's own hash-chained log, and
-nodes gossip those logs to each other directly. To delete something from River
-you would have to delete it from every machine that ever synced it — which is
-what "nothing is deleted" actually means.
+[Event log](src/core/log.ts) · [Two-node demo](scripts/two-nodes.ts) · [Storage](#storage)
+
+Retractions are signed events. A peer that already synced an earlier post can retain its copy.
 
 ```
 RiverFlow/
